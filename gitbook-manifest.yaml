@@ -1,0 +1,72 @@
+name: cuppa-video
+title: Cuppa Video for Docs
+description: Turn documentation pages into short hand-drawn explainer videos.
+summary: |
+  # Cuppa Video for Docs
+
+  Turn GitBook documentation into short, hand-drawn explainer videos.
+
+  ## Setup
+
+  1. Sign in at [cuppai.top](https://cuppai.top).
+  2. Open **Dashboard → API keys**.
+  3. Create a key with video generation access.
+  4. Paste the key into the Cuppa API key field below.
+  5. Keep the API base URL as `https://cuppai.top`.
+
+  The key is billed to your Cuppa account. GitBook users do not need separate Cuppa accounts.
+organization: 9AHVxdC9XUjtiaXY7I5t
+visibility: public
+script: ./src/index.tsx
+categories:
+  - content
+icon: ./assets/icon.png
+previewImages:
+  - ./assets/preview-block.png
+  - ./assets/preview-scenes.png
+externalLinks:
+  - label: Get a Cuppa API key
+    url: https://cuppai.top/dashboard
+  - label: Cuppa API docs
+    url: https://cuppai.top/developers
+  - label: Support
+    url: https://cuppai.top/support
+scopes:
+  - space:content:read
+  - space:metadata:read
+  - site:metadata:read
+blocks:
+  - id: cuppa-video
+    title: "Cuppa: turn this page into a video"
+    description: Generate a hand-drawn explainer from this page's docs URL or a topic.
+secrets:
+  CUPPA_API_KEY: ${{ env.CUPPA_API_KEY }}
+  CUPPA_API_BASE: ${{ env.CUPPA_API_BASE }}
+
+configurations:
+  account:
+    properties:
+      cuppa_api_key:
+        type: string
+        title: Cuppa API key
+        description: Create a key at cuppai.top/dashboard → API keys, then paste it here.
+      cuppa_api_base:
+        type: string
+        title: Cuppa API base URL
+        description: The Cuppa API base URL.
+        default: https://cuppai.top
+    required:
+      - cuppa_api_key
+  site:
+    properties:
+      cuppa_api_key:
+        type: string
+        title: Cuppa API key
+        description: Create a key at cuppai.top/dashboard → API keys, then paste it here.
+      cuppa_api_base:
+        type: string
+        title: Cuppa API base URL
+        description: The Cuppa API base URL.
+        default: https://cuppai.top
+    required:
+      - cuppa_api_key

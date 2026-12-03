@@ -1,0 +1,23 @@
+{
+  "name": "cuppa-gitbook-integration",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn GitBook documentation pages into Cuppa hand-drawn explainer videos.",
+  "scripts": {
+    "dev": "dotenv -e .env -- gitbook integration dev",
+    "publish": "dotenv -e .env -- gitbook integration publish",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gitbook/runtime": "^0.26.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@types/node": "^22.10.2",
+    "dotenv-cli": "^11.1.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
