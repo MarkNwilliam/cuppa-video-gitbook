@@ -31,6 +31,8 @@ externalLinks:
     url: https://cuppai.top/developers
   - label: Support
     url: https://cuppai.top/support
+  - label: Code repository
+    url: https://github.com/MarkNwilliam/cuppa-video-gitbook
 scopes:
   - space:content:read
   - space:metadata:read
