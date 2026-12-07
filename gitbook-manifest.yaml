@@ -16,7 +16,7 @@ summary: |
 
   The key is billed to your Cuppa account. GitBook users do not need separate Cuppa accounts.
 organization: 9AHVxdC9XUjtiaXY7I5t
-visibility: public
+visibility: unlisted
 script: ./src/index.tsx
 categories:
   - content
